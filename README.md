@@ -1,38 +1,50 @@
 # H.O.R.U.S System
 
-**Heavy Operations & Route Unified System.** A multi-company platform for managing heavy transport operations, built first for cement and heavy transport companies.
+**Heavy Operations & Route Unified System**
 
-## The problem
+A multi-tenant business software platform designed to manage the operational and financial workflows of heavy transport companies.
 
-Trucking companies run tractor heads, trailers, drivers and customers across many routes. Trips, expenses, driver advances and invoices end up in paper files and spreadsheets. It is slow to answer simple questions: what did this trip earn, what does this driver owe, which customer has not paid.
+[Developer portfolio](https://kingnarmar.com) · [About the developer](https://github.com/KingNarmar)
 
-## The solution
+> **Product stage:** Android and Windows release preparation. Public store availability is not claimed here.
 
-H.O.R.U.S keeps the whole cycle in one system:
+## Business challenge
 
-- Customers, drivers, and fleet (tractor heads and trailers)
-- Routes and trip lifecycle with status tracking
-- Trip expenses, driver advances and deductions
-- Invoices, payments and customer statements
-- Dashboards and PDF reports (for example the daily trips report)
-- Multi-company accounts with role-based access and subscription plans
+Transport operators need to connect fleet activity, trip costs, driver accounts and customer billing. When records are fragmented across paper and spreadsheets, it becomes difficult to track trip profitability, outstanding payments and operational accountability.
 
-## Engineering
+H.O.R.U.S brings these workflows together in one product.
 
-- **Clean Architecture.** Every feature is split into domain, data and presentation layers. The domain layer holds entities, repository interfaces, use cases and policies. Supabase is used only in the data layer, never from UI code.
-- **Tested architecture.** 480+ test files, including architecture tests that check layer boundaries and critical operations.
-- **CI on every change.** Formatting check, static analysis and the full test suite run in GitHub Actions, then Android and Windows release builds.
-- **Database security.** Supabase PostgreSQL with row level security policies for company data isolation, and test scripts that check access with real user tokens.
-- **Secrets handling.** No keys or keystores in the repository. Configuration is passed at build time and secret files are git-ignored.
+## Product capabilities
 
-## Tech
+| Workflow | Capabilities |
+| --- | --- |
+| Operations | Customers, drivers, tractor heads, trailers, routes and trip lifecycle |
+| Finance | Trip expenses, driver advances and deductions, invoices, payments and customer statements |
+| Reporting | Operational dashboards, PDF reports and spreadsheet exports |
+| Organization | Multiple company workspaces, role-based access and plan-limit foundations |
+| Experience | Responsive layouts and English/Arabic localization |
 
-Flutter and Dart (Android, Windows), Cubit state management, Supabase (PostgreSQL, auth, storage), GitHub Actions.
+## Engineering approach
 
-## Status
+- **Cross-platform:** Flutter and Dart, targeting Android and Windows.
+- **Maintainability:** feature-first Clean Architecture, SOLID principles and Cubit/BLoC state management.
+- **Backend:** Supabase, PostgreSQL, authentication and storage.
+- **Tenant isolation:** database-level Row Level Security and company-scoped access rules.
+- **Quality:** unit, integration and architecture tests, static analysis and GitHub Actions.
+- **Release engineering:** versioned builds and separate development and production environments.
 
-Backend is built and the Android and Windows versions are near release. iOS comes later.
+These are project engineering practices, not claims of independent security certification.
 
-The source code is private. This repository is a showcase only.
+## Portfolio case study
 
-Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar), warehouse manager who builds software across industries. | [kingnarmar.com](https://kingnarmar.com)
+This product demonstrates the translation of complex business workflows into domain models, permission policies, financial calculations, responsive interfaces and reports. The objective is to build a maintainable product that can serve multiple companies without mixing their data.
+
+## Availability and source code
+
+Android and Windows are the initial release targets. iOS is a future platform.
+
+H.O.R.U.S is a proprietary product. This public repository is a portfolio showcase, not the application source code.
+
+---
+
+Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar) · [kingnarmar.com](https://kingnarmar.com)
