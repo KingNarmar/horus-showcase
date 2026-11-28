@@ -1,6 +1,6 @@
 # H.O.R.U.S System
 
-**Heavy Operations & Route Unified System.** A multi-company platform for managing heavy transport operations, built for cement and heavy transport companies.
+**Heavy Operations & Route Unified System.** A multi-company platform for managing heavy transport operations, built first for cement and heavy transport companies.
 
 ## The problem
 
@@ -17,13 +17,21 @@ H.O.R.U.S keeps the whole cycle in one system:
 - Dashboards and PDF reports (for example the daily trips report)
 - Multi-company accounts with role-based access and subscription plans
 
+## Engineering
+
+- **Clean Architecture.** Every feature is split into domain, data and presentation layers. The domain layer holds entities, repository interfaces, use cases and policies. Supabase is used only in the data layer, never from UI code.
+- **Tested architecture.** 480+ test files, including architecture tests that check layer boundaries and critical operations.
+- **CI on every change.** Formatting check, static analysis and the full test suite run in GitHub Actions, then Android and Windows release builds.
+- **Database security.** Supabase PostgreSQL with row level security policies for company data isolation, and test scripts that check access with real user tokens.
+- **Secrets handling.** No keys or keystores in the repository. Configuration is passed at build time and secret files are git-ignored.
+
 ## Tech
 
-Flutter (Android, Windows), Supabase (PostgreSQL, row level security, auth), Clean Architecture and SOLID principles, automated tests and CI.
+Flutter and Dart (Android, Windows), Cubit state management, Supabase (PostgreSQL, auth, storage), GitHub Actions.
 
 ## Status
 
-Backend is built and Android and Windows versions are near release. iOS comes later.
+Backend is built and the Android and Windows versions are near release. iOS comes later.
 
 The source code is private. This repository is a showcase only.
 
